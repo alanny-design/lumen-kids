@@ -1,8 +1,20 @@
 # Miau English Kids
 
-Calm learning for curious kids, by **Miau English**. This repository hosts the Miau English Kids website, including the free **Creative Studio**, which makes printable activities right in the browser.
+Calm learning for curious kids, by **Miau English**.
+
+This repository hosts the Miau English Kids website. It includes the free **Creative Studio**, which makes printable activities right in the browser for kids, families and teachers.
 
 **🌐 Live site: https://alanny-design.github.io/lumen-kids/**
+
+## About
+
+Miau English Kids is the children's learning project from **Miau English**. We make gentle tools that help kids ages 4–8 read, count, play with words and build confidence in English, at their own pace.
+
+- **No ads, no tracking:** no accounts, no analytics and no forms that send data.
+- **Free printables:** every activity is made in your browser, with no sign-up and no limits.
+- **Ages 4–8:** the app is designed for young children, and the Studio puzzles go from Pre-K to high school.
+
+Read more on the [About page](https://alanny-design.github.io/lumen-kids/about.html).
 
 ## Quick links
 
@@ -14,6 +26,8 @@ Calm learning for curious kids, by **Miau English**. This repository hosts the M
 | Library | https://alanny-design.github.io/lumen-kids/library.html |
 | Blog | https://alanny-design.github.io/lumen-kids/blog/ |
 | Support | https://alanny-design.github.io/lumen-kids/support.html |
+| Privacy | https://alanny-design.github.io/lumen-kids/privacy.html |
+| Terms | https://alanny-design.github.io/lumen-kids/terms.html |
 
 ## Creative Studio tools
 
@@ -24,24 +38,46 @@ Calm learning for curious kids, by **Miau English**. This repository hosts the M
 - [**Name Tracing**](https://alanny-design.github.io/lumen-kids/creative-studio/name-tracing.html): rows that fade from tracing to writing alone
 - [**Printables Gallery**](https://alanny-design.github.io/lumen-kids/creative-studio/gallery.html): ready-made color-by-number pages
 
-Everything is static HTML, CSS and JavaScript: no build step, no accounts, no analytics.
+Sheets are sized for Letter paper and can be printed or downloaded as SVG.
+
+## Blog
+
+- [Finding the Just-Right Challenge](https://alanny-design.github.io/lumen-kids/blog/finding-the-just-right-challenge.html)
+- [Five Gentle Ways to End Screen Time](https://alanny-design.github.io/lumen-kids/blog/gentle-ways-to-end-screen-time.html)
+- [Why Printables Still Matter](https://alanny-design.github.io/lumen-kids/blog/why-printables-still-matter.html)
+
+## Status
+
+| Part | Status |
+|---|---|
+| Website and Creative Studio | ✅ Live |
+| Miau English Library | 🚧 In development |
+| Miau English Kids app | 🚧 In development: a friendly guide that listens and talks, lessons that adapt to each child, and every printable saved in one place |
 
 ## Run locally
+
+Everything is static HTML, CSS and JavaScript: no build step and no dependencies.
 
 ```bash
 python -m http.server 8000
 # then open http://localhost:8000
 ```
 
+## Deploy
+
+The site is published with **GitHub Pages** from the `main` branch (root folder). Every push to `main` goes live in about a minute at https://alanny-design.github.io/lumen-kids/.
+
 ## Structure
 
 | Path | What it is |
 |---|---|
 | `index.html`, `styles.css`, `app.js` | Home page |
+| `about.html` | About page with details and links to every section |
 | `creative-studio/` | Studio pages, generators (`tools.js`) and word lists, passages and pictures (`data.js`) |
-| `about.html`, `library.html`, `blog/`, `support.html`, `privacy.html`, `terms.html` | Content pages |
+| `library.html`, `blog/`, `support.html`, `privacy.html`, `terms.html` | Content pages |
 | `assets/js/layout.js` | Shared header, footer and icons for inner pages |
 | `assets/css/pages.css` | Styles for content pages |
+| `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
 ## Feedback
 
