@@ -1,4 +1,4 @@
-// Lumen Kids Creative Studio — printable generators and page controllers.
+// Miau English Kids Creative Studio — printable generators and page controllers.
 // Every sheet is generated in the browser as an SVG page (850×1100 = US Letter at 100 dpi).
 (() => {
   const D = window.STUDIO_DATA;
@@ -11,7 +11,7 @@
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = rand(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const W = 850, H = 1100;
-  const FOOT = `<text x="425" y="1062" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#8a8a7c">Lumen Kids · Creative Studio</text>`;
+  const FOOT = `<text x="425" y="1062" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#8a8a7c">Miau English Kids · Creative Studio</text>`;
   const page = (body, title) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="#fff"/>${title ? `<text x="425" y="92" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#234832">${esc(title)}</text>` : ''}${body}${FOOT}</svg>`;
 
   // ---------- shared UI helpers ----------

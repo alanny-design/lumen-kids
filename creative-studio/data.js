@@ -1,4 +1,4 @@
-// Lumen Kids Creative Studio — local content: word banks, passages and pixel pictures.
+// Miau English Kids Creative Studio — local content: word banks, passages and pixel pictures.
 window.STUDIO_DATA = (() => {
   // ---------- topic banks: [WORD, clue] ----------
   const banks = {

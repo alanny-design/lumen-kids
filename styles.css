@@ -1,4 +1,4 @@
-/* Lumen Kids — site styles (dark theme). */
+/* Miau English Kids — site styles (dark theme). */
 :root {
   /* surfaces (light: #faf9f7 / #f5f0e6 / #fcf8ee) */
   --bg:          #0e1310;
@@ -470,7 +470,7 @@ h1 {
   .brand span { font-size: 1.15rem; }
 }
 
-/* ---------- Lumen Kids additions ---------- */
+/* ---------- Miau English Kids additions ---------- */
 .brand .logo { width: 36px; height: 36px; flex: none; }
 .status-note { margin-top: 18px; font-family: var(--sans); font-size: .82rem; color: var(--muted); max-width: 40ch; }
 .art-card { margin: 0; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); }

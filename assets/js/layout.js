@@ -1,4 +1,4 @@
-// Lumen Kids — shared chrome for inner pages: icon sprite, header, "app in development" card, footer,
+// Miau English Kids — shared chrome for inner pages: icon sprite, header, "app in development" card, footer,
 // plus small behaviours (header border, reveal-on-scroll, single-open FAQ).
 // <body data-root="../"> tells it how deep the page is ('' for root pages).
 (() => {
@@ -35,17 +35,18 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="${root}index.html" aria-label="Lumen Kids home"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><span>Lumen Kids</span></a>
+      <a class="brand" href="${root}index.html" aria-label="Miau English Kids home"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><span>Miau English Kids</span></a>
       <nav class="nav" aria-label="Primary">
         <a class="nav-link hide-sm" href="${root}library.html">Library</a>
         <a class="nav-link hide-sm" href="${root}blog/index.html">Blog</a>
+        <a class="nav-link hide-sm" href="${root}about.html">About</a>
         <a class="btn btn-primary btn-sm" href="${studio('index.html')}">Free Creative Studio</a>
       </nav>
     </div>
   </header>`;
 
   const appCta = `
-  <section class="app-cta reveal" aria-label="The Lumen Kids app">
+  <section class="app-cta reveal" aria-label="The Miau English Kids app">
     <svg class="tablet-art" viewBox="0 0 230 170" aria-hidden="true">
       <rect x="8" y="8" width="214" height="150" rx="16" fill="#0b0f0c" stroke="#2b3830"/>
       <rect x="20" y="20" width="190" height="126" rx="8" fill="#16241b" stroke="none"/>
@@ -55,7 +56,7 @@
     </svg>
     <div class="app-cta-copy">
       <p class="kicker">In development</p>
-      <h2 class="h3">The Lumen Kids app is on its way.</h2>
+      <h2 class="h3">The Miau English Kids app is on its way.</h2>
       <ul>
         <li><svg><use href="#i-chat"/></svg>A friendly guide that listens and talks</li>
         <li><svg><use href="#i-sliders"/></svg>Lessons that adapt to your child</li>
@@ -70,7 +71,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <p class="footer-title">Lumen Kids</p>
+        <p class="footer-title">Miau English Kids</p>
         <p class="footer-tag">Gentle screen time<br>for curious families.</p>
         <a class="btn btn-primary btn-pill" href="${studio('index.html')}">Try the free Studio →</a>
       </div>
@@ -81,14 +82,14 @@
         <a href="${studio('name-tracing.html')}">Name Tracing</a><a href="${studio('gallery.html')}">Printables Gallery</a>
       </nav>
       <nav class="footer-col" aria-label="Company">
-        <h3>Lumen Kids</h3>
-        <a href="${root}index.html">Home</a><a href="${root}library.html">Library</a><a href="${root}blog/index.html">Blog</a><a href="${root}support.html">Support</a>
+        <h3>Miau English Kids</h3>
+        <a href="${root}index.html">Home</a><a href="${root}library.html">Library</a><a href="${root}blog/index.html">Blog</a><a href="${root}about.html">About</a><a href="${root}support.html">Support</a>
       </nav>
     </div>
     <div class="footer-bar">
       <div class="container bar-inner">
-        <div class="socials"><a href="${REPO}" target="_blank" rel="noopener" aria-label="Lumen Kids on GitHub"><svg viewBox="0 0 24 24"><use href="#i-github"/></svg></a></div>
-        <p class="copy">© 2026 Lumen Kids · Miau English</p>
+        <div class="socials"><a href="${REPO}" target="_blank" rel="noopener" aria-label="Miau English Kids on GitHub"><svg viewBox="0 0 24 24"><use href="#i-github"/></svg></a></div>
+        <p class="copy">© 2026 Miau English Kids</p>
         <nav class="legal" aria-label="Legal"><a href="${root}terms.html">Terms</a><a href="${root}privacy.html">Privacy</a></nav>
       </div>
     </div>

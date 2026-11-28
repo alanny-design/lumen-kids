@@ -1,4 +1,4 @@
-// Lumen Kids — landing page enhancements.
+// Miau English Kids — landing page enhancements.
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 

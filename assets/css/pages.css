@@ -1,4 +1,4 @@
-/* Lumen Kids — content pages (library, support, blog, legal). */
+/* Miau English Kids — content pages (library, support, blog, legal). */
    Builds on ../styles.css tokens and creative-studio/studio.css components. */
 
 .page-main { position: relative; overflow: hidden; padding: 36px 0 70px; }
@@ -187,9 +187,16 @@ body.auth { min-height: 100vh; background: #120f0b; }
   .code-boxes input { width: 42px; height: 52px; }
 }
 
-/* ---------- Lumen Kids: blog covers + byline ---------- */
+/* ---------- Miau English Kids: blog covers + byline ---------- */
 .post-card > svg { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; }
 .prose .byline { display: flex; align-items: center; gap: 10px; font-family: var(--sans); font-size: .88rem; color: var(--ink); }
 .prose .byline .logo { width: 28px; height: 28px; }
 .prose .post-cover svg { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); }
 .post .prose > article > p:first-child { font-family: var(--serif); font-weight: 700; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+
+/* about */
+.about-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin: 28px 0 44px; }
+.about-link { display: block; padding: 18px 20px; border-radius: 14px; text-decoration: none; color: inherit; border: 1px solid #4a3f26; background: linear-gradient(170deg, #211c14, #18150f); transition: transform .25s, border-color .25s; }
+.about-link:hover { transform: translateY(-3px); border-color: #d4b26a; }
+.about-link h3 { font-family: var(--crimson); font-size: 1.2rem; line-height: 1.2; }
+.about-link p { color: var(--ink-2); font-size: .9rem; line-height: 1.55; margin-top: 6px; }
