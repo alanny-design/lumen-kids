@@ -4,7 +4,7 @@ Calm learning for curious kids, by **Miau English**.
 
 This repository hosts the Miau English Kids website. It includes the free **Creative Studio**, which makes printable activities right in the browser for kids, families and teachers.
 
-**🌐 Live site: https://alanny-design.github.io/lumen-kids/**
+**🌐 [Open the live site →](https://alanny-design.github.io/lumen-kids/)** · [About](https://alanny-design.github.io/lumen-kids/about.html) · [Creative Studio](https://alanny-design.github.io/lumen-kids/creative-studio/)
 
 ## About
 
@@ -18,16 +18,37 @@ Read more on the [About page](https://alanny-design.github.io/lumen-kids/about.h
 
 ## Quick links
 
-| Page | Link |
+### Site
+
+| Page | What you'll find |
 |---|---|
-| Home | https://alanny-design.github.io/lumen-kids/ |
-| About | https://alanny-design.github.io/lumen-kids/about.html |
-| Creative Studio | https://alanny-design.github.io/lumen-kids/creative-studio/ |
-| Library | https://alanny-design.github.io/lumen-kids/library.html |
-| Blog | https://alanny-design.github.io/lumen-kids/blog/ |
-| Support | https://alanny-design.github.io/lumen-kids/support.html |
-| Privacy | https://alanny-design.github.io/lumen-kids/privacy.html |
-| Terms | https://alanny-design.github.io/lumen-kids/terms.html |
+| 🏠 [Home](https://alanny-design.github.io/lumen-kids/) | The big picture of Miau English Kids |
+| 💛 [About](https://alanny-design.github.io/lumen-kids/about.html) | Who we are, what's available and links to everything |
+| 🎨 [Creative Studio](https://alanny-design.github.io/lumen-kids/creative-studio/) | Free printable makers, right in the browser |
+| 📚 [Library](https://alanny-design.github.io/lumen-kids/library.html) | Stories and lessons we're building |
+| ✏️ [Blog](https://alanny-design.github.io/lumen-kids/blog/) | Ideas for calm learning at home |
+| 💬 [Support](https://alanny-design.github.io/lumen-kids/support.html) | Answers to common questions |
+| 🔒 [Privacy](https://alanny-design.github.io/lumen-kids/privacy.html) | We don't collect your data |
+| 📄 [Terms](https://alanny-design.github.io/lumen-kids/terms.html) | The simple rules for using the site |
+
+### Printables
+
+| Tool | Link |
+|---|---|
+| Color by Number | [Open](https://alanny-design.github.io/lumen-kids/creative-studio/color-by-number.html) |
+| Word Search | [Open](https://alanny-design.github.io/lumen-kids/creative-studio/word-search.html) |
+| Crossword | [Open](https://alanny-design.github.io/lumen-kids/creative-studio/crossword.html) |
+| Reading Passage | [Open](https://alanny-design.github.io/lumen-kids/creative-studio/reading-passage.html) |
+| Name Tracing | [Open](https://alanny-design.github.io/lumen-kids/creative-studio/name-tracing.html) |
+| Printables Gallery | [Open](https://alanny-design.github.io/lumen-kids/creative-studio/gallery.html) |
+
+### Project
+
+| What | Link |
+|---|---|
+| Source code | [github.com/alanny-design/lumen-kids](https://github.com/alanny-design/lumen-kids) |
+| Report a bug or share an idea | [Issues](https://github.com/alanny-design/lumen-kids/issues) |
+| Open a new issue | [New issue](https://github.com/alanny-design/lumen-kids/issues/new) |
 
 ## Creative Studio tools
 
@@ -65,7 +86,7 @@ python -m http.server 8000
 
 ## Deploy
 
-The site is published with **GitHub Pages** from the `main` branch (root folder). Every push to `main` goes live in about a minute at https://alanny-design.github.io/lumen-kids/.
+The site is published with **GitHub Pages** from the `main` branch (root folder). Every push to `main` goes live in about a minute at [alanny-design.github.io/lumen-kids](https://alanny-design.github.io/lumen-kids/).
 
 ## Structure
 
