@@ -1,6 +1,6 @@
 # Lumen Kids
 
-Calm learning for curious kids. This repository hosts the Lumen Kids website, including the free **Creative Studio**, which makes printable activities right in the browser:
+Calm learning for curious kids, by **Miau English**. This repository hosts the Lumen Kids website, including the free **Creative Studio**, which makes printable activities right in the browser:
 
 - **Color by Number**: pixel pictures with plain numbers, addition or subtraction
 - **Word Search**: grade-based sizes, three difficulty levels, answer key
@@ -30,4 +30,4 @@ python -m http.server 8000
 
 ## Feedback
 
-Ideas and bug reports are welcome in [Issues](https://github.com/patriky1/lumen-kids/issues).
+Ideas and bug reports are welcome in [Issues](https://github.com/alanny-design/lumen-kids/issues).

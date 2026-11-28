@@ -3,7 +3,7 @@
 // <body data-root="../"> tells it how deep the page is ('' for root pages).
 (() => {
   const root = document.body.dataset.root ?? '';
-  const REPO = 'https://github.com/patriky1/lumen-kids';
+  const REPO = 'https://github.com/alanny-design/lumen-kids';
   const studio = p => `${root}creative-studio/${p}`;
   const sprite = `
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -88,7 +88,7 @@
     <div class="footer-bar">
       <div class="container bar-inner">
         <div class="socials"><a href="${REPO}" target="_blank" rel="noopener" aria-label="Lumen Kids on GitHub"><svg viewBox="0 0 24 24"><use href="#i-github"/></svg></a></div>
-        <p class="copy">© 2026 Lumen Kids</p>
+        <p class="copy">© 2026 Lumen Kids · Miau English</p>
         <nav class="legal" aria-label="Legal"><a href="${root}terms.html">Terms</a><a href="${root}privacy.html">Privacy</a></nav>
       </div>
     </div>
