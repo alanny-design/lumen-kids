@@ -3,11 +3,10 @@
 // <body data-root="../"> tells it how deep the page is ('' for root pages).
 (() => {
   const root = document.body.dataset.root ?? '';
-  const REPO = 'https://github.com/alanny-design/lumen-kids';
+  const REPO = 'https://github.com/alanny-design/miau-english-kids';
   const studio = p => `${root}creative-studio/${p}`;
   const sprite = `
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="logo" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18.5" fill="#1f3d2b" stroke="#d4b26a" stroke-width="1.5"/><path d="M20 7c.9 7 5.9 12 13 13-7.1.9-12.1 6-13 13-.9-7-5.9-12.1-13-13 7.1-1 12.1-6 13-13z" fill="#f2c94c" stroke="none"/><circle cx="29.5" cy="10.5" r="1.7" fill="#f2c94c" stroke="none"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
     <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
     <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></symbol>
@@ -35,7 +34,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="${root}index.html" aria-label="Miau English Kids home"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><span>Miau English Kids</span></a>
+      <a class="brand" href="${root}index.html" aria-label="Miau English Kids home"><img class="logo" src="${root}assets/img/logo.webp" alt="" width="36" height="36"><span>Miau English Kids</span></a>
       <nav class="nav" aria-label="Primary">
         <a class="nav-link hide-sm" href="${root}library.html">Library</a>
         <a class="nav-link hide-sm" href="${root}blog/index.html">Blog</a>
